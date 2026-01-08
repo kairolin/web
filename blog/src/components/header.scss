@@ -1,0 +1,35 @@
+.head-warp{
+    background: #FFFFFF;
+    box-shadow: 0 0 2px 0 rgba(204,204,204,0.50);
+}
+.blog-head{
+    width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    height: 64px;
+    line-height: 64px;
+    .hed-right{
+        text-align: right;
+        font-family: PingFangSC-Regular;
+        font-size: 16px;
+        color: #01CE8D;
+        text-align: center;
+        span{
+            width: 40px;
+            height: 40px;
+            display: inline-block;
+            border-radius: 100%;
+            border: 1px solid rebeccapurple;
+            margin-left: 30px;
+            position: relative;
+            top: 12px;
+            img{
+                width: 40px;
+                height: 40px;
+            }
+        }
+    }
+    .left-con{
+        flex: 1;
+    }
+}
